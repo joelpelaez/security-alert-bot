@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -411,15 +411,15 @@ wheels = [
 
 [[package]]
 name = "html-to-markdown"
-version = "3.18.1"
+version = "3.23.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a6/53/b5cc6db35fb3f262f5173e83f1f03f2e278c02b3449ce44c11615589a109/html_to_markdown-3.18.1.tar.gz", hash = "sha256:1ccd353ca779164f53b97b9235c63f9645b54bcc2ac69cfc6ea582900eaad726", size = 6011962, upload-time = "2026-10-15T08:23:30.672Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/cc/3eb83201691a0376c42f47525880b1d130bb5eeba6ed6d3217ece82b9fc0/html_to_markdown-3.23.4.tar.gz", hash = "sha256:d0b162d24aad8e22af5004120b51e7821b8223815591676c1078c64dfbc867d5", size = 6204427, upload-time = "2026-11-25T22:02:26.324Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/28/e2208a9e7dbc448d0157bd6c4b9db7480d86a7241e27748b0372f350c55b/html_to_markdown-3.18.1-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:f4342b0771e3d084a3100b202c6a3dec7a0725d96343d766eb0c05efa78658f2", size = 8345480, upload-time = "2026-10-15T08:23:19.323Z" },
-    { url = "https://files.pythonhosted.org/packages/f6/be/d4d070b4c7fd989270e6c66590abbe80010db03b913148af54d011260491/html_to_markdown-3.18.1-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:63fe47c3b38fa7b4feb269d1d413d550476ae2c48280b5db7a904208997f4c8c", size = 7862705, upload-time = "2026-10-15T08:23:21.39Z" },
-    { url = "https://files.pythonhosted.org/packages/34/9f/2332a412bb700d573ff46a35fb6b11e14783eb74bdd0c4fa67fd78c315eb/html_to_markdown-3.18.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:f7acb8a776573cdc71dc0fc60d2e3b2038665fbfa0776ff45b544bbbff2ea021", size = 8112032, upload-time = "2026-10-15T08:23:23.685Z" },
-    { url = "https://files.pythonhosted.org/packages/9e/4e/80f077c539743466e0cf070abeb2c7ad8a927d513410a2400a6d7f6736a3/html_to_markdown-3.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4831435f07ffc10c24f26dfdcd67bf52742e0223c97d17f18b875528b3d2cded", size = 8607928, upload-time = "2026-10-15T08:23:25.73Z" },
-    { url = "https://files.pythonhosted.org/packages/37/c4/445b7af1a309a97f0f6d346289efe05e59154993a655ea364d2bcc901e6d/html_to_markdown-3.18.1-cp310-abi3-win_amd64.whl", hash = "sha256:ddf6dba0c7d8f47a8889ee4be6d286da9bf23ca430fd027fdab4c9adf06fa017", size = 8588175, upload-time = "2026-10-15T08:23:28.016Z" },
+    { url = "https://files.pythonhosted.org/packages/e8/bb/4be0a20759e50fb460823cf310537ab1febb523bf7df38a689a35d482e9e/html_to_markdown-3.23.4-cp311-abi3-macosx_15_0_arm64.whl", hash = "sha256:50fb4ed1617bb0875e50f122d5e5c81feb16c72c38bdd585e7d4371487071b9d", size = 8131639, upload-time = "2026-11-25T22:02:16.005Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/d3/242c4c6c892165398ee0af66049042978ffa3ae91b88269f7e29e0ad37d9/html_to_markdown-3.23.4-cp311-abi3-macosx_15_0_x86_64.whl", hash = "sha256:f5eabee71de4904b64ba1dc020a751f3858ee227e3f23de6da782150e4e56043", size = 8606163, upload-time = "2026-11-25T22:02:17.881Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/95/e15a9e69ac619f77c3c4362d136789332fe203c17934d977c82486609f9d/html_to_markdown-3.23.4-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:c00c6a5090c1f458e525ef3eb99d5d0635b91a17f240f584de00d55607c6c116", size = 8377427, upload-time = "2026-11-25T22:02:19.983Z" },
+    { url = "https://files.pythonhosted.org/packages/71/3a/0ef462ae5802c5cd752e4dca9bd9702dcac1b6b2becba0714fe9f959ede4/html_to_markdown-3.23.4-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:aefda9f0251af892bf78202211e706028c2a9eea8c02c847e26c9c03f751ff2b", size = 8864178, upload-time = "2026-11-25T22:02:21.977Z" },
+    { url = "https://files.pythonhosted.org/packages/98/57/d6dde190efb6435d400576c812f8fdd787e068c81f28af6e279e42fad1eb/html_to_markdown-3.23.4-cp311-abi3-win_amd64.whl", hash = "sha256:8adb33e9abb9239d8ed3741c757e390d49c474cbf843b8feff6492606643e4c8", size = 8920200, upload-time = "2026-11-25T22:02:24.201Z" },
 ]
 
 [[package]]
